@@ -1,6 +1,6 @@
 # Rafael Chagas
 
-Estudo Análise e Desenvolvimento de Sistemas na Fatec São Caetano do Sul (conclusão em 2027) e procuro estágio em desenvolvimento, automação ou dados. Moro em São Bernardo do Campo, SP.
+Estudo Análise e Desenvolvimento de Sistemas na Fatec São Caetano do Sul (conclusão em 2027) e procuro estágio em desenvolvimento, automação ou dados. Também pego trabalho freelance. Moro em São Bernardo do Campo, SP.
 
 Gosto de pegar um problema do dia a dia de uma empresa pequena e resolver com código que dá pra testar e colocar no ar. Todos os projetos abaixo estão publicados e têm README explicando as decisões.
 
